@@ -24,96 +24,11 @@
             "style": {
                 "type": "oval"
             }
-        }, {
-            "key": "csp_iqiyi",
-            "name": "👌qiqi[影视1080P]",
-            "type": 3,
-            "api": "csp_iqiyi",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "jar": "./琪琪家.jar"
-        }, {
-            "key": "果果家②PY",
-            "name": "guoguo丨[1080P&&4k]",
-            "api": "./T3芒果TV.py",
-            "filterable": 1,
-            "quickSearch": 1,
-            "searchable": 1,
-            "type": 3
-        }, {
-            "key": "csp-youku",
-            "name": "👌kuku[影视1080P]",
-            "type": 3,
-            "api": "csp_youku",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "jar": "./库库家.jar"
-        }, {
-            "key": "tengteng",
-            "name": "👌tengteng[1080P&&4k]",
-            "type": 3,
-            "api": "./drpy2.min.js",
-            "ext": "./qq.js"
-        }, {
-            "key": "红果new PY",
-            "name": "👌红果短剧|[短剧]",
-            "api": "./红果短剧new.py",
-            "filterable": 1,
-            "quickSearch": 1,
-            "searchable": 1,
-            "type": 3
-        }, {
-            "key": "红果短剧修复版.py",
-            "name": "👌红果短剧线路一丨[短剧",
-            "api": "./红果短剧修复版.py",
-            "filterable": 1,
-            "quickSearch": 1,
-            "searchable": 1,
-            "type": 3
-        }, {
-            "key": "红果(显季优化版).py",
-            "name": "👌红果短剧线路二丨[短剧",
-            "api": "./红果(显季优化版).py",
-            "filterable": 1,
-            "quickSearch": 1,
-            "searchable": 1,
-            "type": 3
-        }, {
-            "key": "红果_酒亓3.py",
-            "name": "👌红果短剧线路三丨[短剧",
-            "api": "./红果_酒亓3.py",
-            "filterable": 1,
-            "quickSearch": 1,
-            "searchable": 1,
-            "type": 3
-        }, {
-            "key": "韩剧狗 PY",
-            "name": "👌韩剧狗丨[影视1080P]",
-            "api": "./韩剧狗.py",
-            "filterable": 1,
-            "quickSearch": 1,
-            "searchable": 1,
-            "type": 3
-        }, {
+        }, 
+		{
             "key": "瓜子优质 PY",
             "name": "👌瓜子优质丨[影视1080P]",
             "api": "./瓜子优质.py",
-            "filterable": 1,
-            "quickSearch": 1,
-            "searchable": 1,
-            "type": 3
-        }, {
-            "key": "瓜子影视",
-            "name": "👌瓜子影视|[影视1080P]",
-            "type": 3,
-            "api": "csp_Gz360",
-            "jar": "./yl6.jar"
-        }, {
-            "key": "猎手PY",
-            "name": "👌猎手丨[影视1080P]",
-            "api": "./猎手.py",
             "filterable": 1,
             "quickSearch": 1,
             "searchable": 1,
@@ -158,7 +73,17 @@
             "quickSearch": 1,
             "searchable": 1,
             "type": 3
-        }, {
+        }, 
+		{
+            "key": "奈飞.py",
+            "name": "👌奈飞.py",
+            "api": "./奈飞.py",
+            "filterable": 1,
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 3
+        },
+		{
             "key": "开心影院PY",
             "name": "👌开心影院丨[影视1080P]",
             "api": "./开心影院.py",
@@ -219,48 +144,56 @@
             "name": "新4k[4k影视]",
             "type": 1,
             "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod/"
-        },  {
+        }, 
+         {
+            "key": "米诺.py",
+            "name": "🍊米诺┃[4k]",
+            "api": "./米诺.py",
+            "filterable": 1,
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 3
+        }, {
+            "key": "咕噜.py",
+            "name": "👌咕噜┃[4k]",
+            "api": "./咕噜.py",
+            "filterable": 1,
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 3
+        }, {
+            "key": "河豚.py",
+            "name": "👌河豚┃[4k]",
+            "api": "./河豚.py",
+            "filterable": 1,
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 3
+        }, {
+            "key": "剧迷.py",
+            "name": "👌剧迷┃[4k]",
+            "api": "./剧迷.py",
+            "filterable": 1,
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 3
+        }, {
+            "key": "橘汁.py",
+            "name": "👌橘汁┃[4k]",
+            "api": "./橘汁.py",
+            "filterable": 1,
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 3
+        },
+		{
             "key": "可可影视",
             "name": "可可[影视1080P]",
             "type": 3,
             "api": "csp_XBPQ",
             "jar": "./1118.jar",
             "ext": "./kkys.json"
-        }, {
-            "key": "七味短剧",
-            "name": "😄极速┃[短剧]",
-            "type": 3,
-            "jar": "./源力.jar",
-            "api": "csp_XBPQ",
-            "timeout": 60,
-            "ext": "./七味短剧.json",
-            "jar": "./svip.jar",
-            "类型": "短剧"
-        }, {
-            "key": "星芽短剧",
-            "name": "😄星芽｜[短剧]",
-            "type": 3,
-            "api": "./星芽短剧.py",
-            "searchable": 1,
-            "changeable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "genre": "shortdrama"
-        }, {
-            "key": "剧圈圈⁹⁹",
-            "name": "👌剧圈圈| APP[影视1080P]",
-            "type": 3,
-            "api": "./99APP.py",
-            "ext": {
-                "host": "http://124.221.3.182:19987/app/bn",
-                "appkey": "d1f0c269eab74d93821fffc9befdbbba",
-                "versionName": "1.2.0",
-                "name": "剧圈圈",
-                "package": "com.qingtangxiaozhuan.xyz",
-                "buildNumber": "2002",
-                "buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
-            }
-        }, {
+        },  {
             "key": "农民影视",
             "name": "💡农民｜[影视1080P]",
             "type": 3,
